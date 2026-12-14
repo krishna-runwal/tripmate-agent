@@ -1,0 +1,347 @@
+{
+  "_note": "SAMPLE DATA, approximate, not a forecast",
+  "tokyo": {
+    "1": {
+      "conditions": "cold, dry",
+      "temp_range_c": [
+        2,
+        10
+      ]
+    },
+    "2": {
+      "conditions": "cold, dry",
+      "temp_range_c": [
+        3,
+        11
+      ]
+    },
+    "3": {
+      "conditions": "cool, mild",
+      "temp_range_c": [
+        6,
+        14
+      ]
+    },
+    "4": {
+      "conditions": "mild",
+      "temp_range_c": [
+        11,
+        19
+      ]
+    },
+    "5": {
+      "conditions": "warm",
+      "temp_range_c": [
+        16,
+        23
+      ]
+    },
+    "6": {
+      "conditions": "rainy, humid",
+      "temp_range_c": [
+        20,
+        26
+      ]
+    },
+    "7": {
+      "conditions": "hot, humid",
+      "temp_range_c": [
+        24,
+        30
+      ]
+    },
+    "8": {
+      "conditions": "hot, humid",
+      "temp_range_c": [
+        25,
+        31
+      ]
+    },
+    "9": {
+      "conditions": "warm, typhoon risk",
+      "temp_range_c": [
+        21,
+        28
+      ]
+    },
+    "10": {
+      "conditions": "mild",
+      "temp_range_c": [
+        15,
+        22
+      ]
+    },
+    "11": {
+      "conditions": "cool, clear",
+      "temp_range_c": [
+        10,
+        17
+      ]
+    },
+    "12": {
+      "conditions": "cold, dry",
+      "temp_range_c": [
+        5,
+        12
+      ]
+    }
+  },
+  "paris": {
+    "1": {
+      "conditions": "cold, cloudy",
+      "temp_range_c": [
+        3,
+        8
+      ]
+    },
+    "2": {
+      "conditions": "cold",
+      "temp_range_c": [
+        3,
+        9
+      ]
+    },
+    "3": {
+      "conditions": "cool",
+      "temp_range_c": [
+        5,
+        13
+      ]
+    },
+    "4": {
+      "conditions": "mild",
+      "temp_range_c": [
+        7,
+        16
+      ]
+    },
+    "5": {
+      "conditions": "mild",
+      "temp_range_c": [
+        11,
+        20
+      ]
+    },
+    "6": {
+      "conditions": "warm",
+      "temp_range_c": [
+        14,
+        23
+      ]
+    },
+    "7": {
+      "conditions": "warm",
+      "temp_range_c": [
+        16,
+        26
+      ]
+    },
+    "8": {
+      "conditions": "warm",
+      "temp_range_c": [
+        16,
+        26
+      ]
+    },
+    "9": {
+      "conditions": "mild",
+      "temp_range_c": [
+        13,
+        22
+      ]
+    },
+    "10": {
+      "conditions": "cool, rainy",
+      "temp_range_c": [
+        10,
+        17
+      ]
+    },
+    "11": {
+      "conditions": "cool, rainy",
+      "temp_range_c": [
+        6,
+        12
+      ]
+    },
+    "12": {
+      "conditions": "cold, rainy",
+      "temp_range_c": [
+        4,
+        9
+      ]
+    }
+  },
+  "dubai": {
+    "1": {
+      "conditions": "pleasant, sunny",
+      "temp_range_c": [
+        15,
+        24
+      ]
+    },
+    "2": {
+      "conditions": "pleasant, sunny",
+      "temp_range_c": [
+        16,
+        26
+      ]
+    },
+    "3": {
+      "conditions": "warm",
+      "temp_range_c": [
+        19,
+        29
+      ]
+    },
+    "4": {
+      "conditions": "hot",
+      "temp_range_c": [
+        23,
+        34
+      ]
+    },
+    "5": {
+      "conditions": "very hot",
+      "temp_range_c": [
+        27,
+        38
+      ]
+    },
+    "6": {
+      "conditions": "very hot",
+      "temp_range_c": [
+        29,
+        40
+      ]
+    },
+    "7": {
+      "conditions": "extremely hot, humid",
+      "temp_range_c": [
+        31,
+        42
+      ]
+    },
+    "8": {
+      "conditions": "extremely hot, humid",
+      "temp_range_c": [
+        32,
+        42
+      ]
+    },
+    "9": {
+      "conditions": "very hot",
+      "temp_range_c": [
+        29,
+        39
+      ]
+    },
+    "10": {
+      "conditions": "hot",
+      "temp_range_c": [
+        25,
+        36
+      ]
+    },
+    "11": {
+      "conditions": "warm, sunny",
+      "temp_range_c": [
+        21,
+        31
+      ]
+    },
+    "12": {
+      "conditions": "pleasant, sunny",
+      "temp_range_c": [
+        17,
+        26
+      ]
+    }
+  },
+  "reykjavik": {
+    "1": {
+      "conditions": "cold, snow and wind",
+      "temp_range_c": [
+        -2,
+        3
+      ]
+    },
+    "2": {
+      "conditions": "cold, snow and wind",
+      "temp_range_c": [
+        -2,
+        3
+      ]
+    },
+    "3": {
+      "conditions": "cold, windy",
+      "temp_range_c": [
+        -1,
+        4
+      ]
+    },
+    "4": {
+      "conditions": "chilly",
+      "temp_range_c": [
+        1,
+        6
+      ]
+    },
+    "5": {
+      "conditions": "cool",
+      "temp_range_c": [
+        4,
+        10
+      ]
+    },
+    "6": {
+      "conditions": "cool, long daylight",
+      "temp_range_c": [
+        7,
+        12
+      ]
+    },
+    "7": {
+      "conditions": "cool, mild",
+      "temp_range_c": [
+        9,
+        14
+      ]
+    },
+    "8": {
+      "conditions": "cool",
+      "temp_range_c": [
+        8,
+        14
+      ]
+    },
+    "9": {
+      "conditions": "cool, rainy",
+      "temp_range_c": [
+        6,
+        11
+      ]
+    },
+    "10": {
+      "conditions": "chilly, rainy",
+      "temp_range_c": [
+        2,
+        7
+      ]
+    },
+    "11": {
+      "conditions": "cold",
+      "temp_range_c": [
+        0,
+        5
+      ]
+    },
+    "12": {
+      "conditions": "cold, occasional snow",
+      "temp_range_c": [
+        -2,
+        3
+      ]
+    }
+  }
+}
