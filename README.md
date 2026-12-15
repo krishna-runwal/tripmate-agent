@@ -3,6 +3,8 @@
 
 An agentic travel assistant. The LLM decides which tools to call for each question, then writes one answer from the results.
 
+🎥 **Demo video:** [Watch the Loom walkthrough](https://www.loom.com/share/3ef46a417c8d45c48137482b160fded0)
+
 ## Setup
 
 Requires Python 3.10+ and a free [Groq API key](https://console.groq.com/keys) (no credit card needed).
