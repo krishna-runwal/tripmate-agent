@@ -1,0 +1,6 @@
+Demo questions
+
+1. What should I pack for Tokyo in March?            (multi-tool, chained)
+2. What are the visa rules for Barcelona?            (single tool)
+3. Can you book my flight to Barcelona?              (out of scope, no tools)
+4. What's the weather in London in March?            (unsupported destination)

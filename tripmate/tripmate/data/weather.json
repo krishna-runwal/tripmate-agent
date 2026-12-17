@@ -1,0 +1,395 @@
+{
+  "_note": "SAMPLE DATA, approximate monthly averages, not a forecast",
+  "tokyo": {
+    "1": {
+      "conditions": "cold and dry, sunny days",
+      "temp_range_c": [
+        2,
+        10
+      ],
+      "rainfall": "low"
+    },
+    "2": {
+      "conditions": "cold and dry, occasional light snow",
+      "temp_range_c": [
+        3,
+        10
+      ],
+      "rainfall": "low"
+    },
+    "3": {
+      "conditions": "cool and mild, cherry blossom season starting",
+      "temp_range_c": [
+        6,
+        14
+      ],
+      "rainfall": "moderate"
+    },
+    "4": {
+      "conditions": "mild and pleasant, some rain",
+      "temp_range_c": [
+        11,
+        19
+      ],
+      "rainfall": "moderate"
+    },
+    "5": {
+      "conditions": "warm and pleasant, occasional rain",
+      "temp_range_c": [
+        16,
+        23
+      ],
+      "rainfall": "moderate"
+    },
+    "6": {
+      "conditions": "warm, humid, rainy season",
+      "temp_range_c": [
+        19,
+        25
+      ],
+      "rainfall": "high"
+    },
+    "7": {
+      "conditions": "hot and humid",
+      "temp_range_c": [
+        23,
+        29
+      ],
+      "rainfall": "moderate"
+    },
+    "8": {
+      "conditions": "very hot and humid, typhoon risk",
+      "temp_range_c": [
+        25,
+        31
+      ],
+      "rainfall": "moderate"
+    },
+    "9": {
+      "conditions": "warm, humid, typhoon risk",
+      "temp_range_c": [
+        21,
+        27
+      ],
+      "rainfall": "high"
+    },
+    "10": {
+      "conditions": "mild and pleasant, autumn foliage starting",
+      "temp_range_c": [
+        15,
+        22
+      ],
+      "rainfall": "moderate"
+    },
+    "11": {
+      "conditions": "cool and dry, autumn foliage",
+      "temp_range_c": [
+        9,
+        17
+      ],
+      "rainfall": "low"
+    },
+    "12": {
+      "conditions": "cool and dry",
+      "temp_range_c": [
+        4,
+        12
+      ],
+      "rainfall": "low"
+    }
+  },
+  "reykjavik": {
+    "1": {
+      "conditions": "cold, very short daylight, snow possible",
+      "temp_range_c": [
+        -3,
+        2
+      ],
+      "rainfall": "moderate"
+    },
+    "2": {
+      "conditions": "cold, snow and wind possible",
+      "temp_range_c": [
+        -2,
+        3
+      ],
+      "rainfall": "moderate"
+    },
+    "3": {
+      "conditions": "cold and windy, changeable",
+      "temp_range_c": [
+        -1,
+        4
+      ],
+      "rainfall": "moderate"
+    },
+    "4": {
+      "conditions": "cool, changeable, light rain or snow",
+      "temp_range_c": [
+        1,
+        6
+      ],
+      "rainfall": "moderate"
+    },
+    "5": {
+      "conditions": "cool and fresh, longer daylight",
+      "temp_range_c": [
+        4,
+        10
+      ],
+      "rainfall": "low"
+    },
+    "6": {
+      "conditions": "mild, near-midnight sun",
+      "temp_range_c": [
+        7,
+        13
+      ],
+      "rainfall": "moderate"
+    },
+    "7": {
+      "conditions": "mild, near-midnight sun, light rain",
+      "temp_range_c": [
+        9,
+        15
+      ],
+      "rainfall": "moderate"
+    },
+    "8": {
+      "conditions": "mild and breezy, long daylight",
+      "temp_range_c": [
+        8,
+        14
+      ],
+      "rainfall": "moderate"
+    },
+    "9": {
+      "conditions": "cool, wet and windy",
+      "temp_range_c": [
+        6,
+        11
+      ],
+      "rainfall": "high"
+    },
+    "10": {
+      "conditions": "cold, wet and windy",
+      "temp_range_c": [
+        2,
+        7
+      ],
+      "rainfall": "high"
+    },
+    "11": {
+      "conditions": "cold, short daylight",
+      "temp_range_c": [
+        -1,
+        4
+      ],
+      "rainfall": "moderate"
+    },
+    "12": {
+      "conditions": "cold, very short daylight, snow possible",
+      "temp_range_c": [
+        -3,
+        2
+      ],
+      "rainfall": "moderate"
+    }
+  },
+  "bangkok": {
+    "1": {
+      "conditions": "hot and dry, comfortable cool season",
+      "temp_range_c": [
+        22,
+        32
+      ],
+      "rainfall": "low"
+    },
+    "2": {
+      "conditions": "hot and dry, low humidity",
+      "temp_range_c": [
+        24,
+        33
+      ],
+      "rainfall": "low"
+    },
+    "3": {
+      "conditions": "hot and increasingly humid",
+      "temp_range_c": [
+        26,
+        34
+      ],
+      "rainfall": "low"
+    },
+    "4": {
+      "conditions": "very hot, hot season peak",
+      "temp_range_c": [
+        27,
+        35
+      ],
+      "rainfall": "low"
+    },
+    "5": {
+      "conditions": "hot and humid, rain showers begin",
+      "temp_range_c": [
+        27,
+        34
+      ],
+      "rainfall": "high"
+    },
+    "6": {
+      "conditions": "hot, humid, monsoon rain",
+      "temp_range_c": [
+        26,
+        33
+      ],
+      "rainfall": "high"
+    },
+    "7": {
+      "conditions": "hot, humid, frequent heavy showers",
+      "temp_range_c": [
+        26,
+        32
+      ],
+      "rainfall": "high"
+    },
+    "8": {
+      "conditions": "hot, humid, frequent heavy showers",
+      "temp_range_c": [
+        26,
+        32
+      ],
+      "rainfall": "high"
+    },
+    "9": {
+      "conditions": "hot, humid, heaviest monsoon rain",
+      "temp_range_c": [
+        25,
+        32
+      ],
+      "rainfall": "high"
+    },
+    "10": {
+      "conditions": "hot, humid, heavy rain",
+      "temp_range_c": [
+        25,
+        32
+      ],
+      "rainfall": "high"
+    },
+    "11": {
+      "conditions": "warm and drier, cool season begins",
+      "temp_range_c": [
+        24,
+        32
+      ],
+      "rainfall": "low"
+    },
+    "12": {
+      "conditions": "warm and dry, most comfortable",
+      "temp_range_c": [
+        22,
+        31
+      ],
+      "rainfall": "low"
+    }
+  },
+  "barcelona": {
+    "1": {
+      "conditions": "cool and mostly dry",
+      "temp_range_c": [
+        6,
+        14
+      ],
+      "rainfall": "low"
+    },
+    "2": {
+      "conditions": "cool and mostly dry",
+      "temp_range_c": [
+        7,
+        15
+      ],
+      "rainfall": "low"
+    },
+    "3": {
+      "conditions": "mild, occasional rain",
+      "temp_range_c": [
+        9,
+        16
+      ],
+      "rainfall": "moderate"
+    },
+    "4": {
+      "conditions": "mild and pleasant, some rain",
+      "temp_range_c": [
+        11,
+        18
+      ],
+      "rainfall": "moderate"
+    },
+    "5": {
+      "conditions": "warm and pleasant",
+      "temp_range_c": [
+        14,
+        21
+      ],
+      "rainfall": "moderate"
+    },
+    "6": {
+      "conditions": "warm and sunny",
+      "temp_range_c": [
+        18,
+        25
+      ],
+      "rainfall": "low"
+    },
+    "7": {
+      "conditions": "hot and sunny",
+      "temp_range_c": [
+        21,
+        28
+      ],
+      "rainfall": "low"
+    },
+    "8": {
+      "conditions": "hot, sunny and crowded",
+      "temp_range_c": [
+        22,
+        28
+      ],
+      "rainfall": "low"
+    },
+    "9": {
+      "conditions": "warm, occasional heavy showers",
+      "temp_range_c": [
+        19,
+        25
+      ],
+      "rainfall": "moderate"
+    },
+    "10": {
+      "conditions": "mild, some rain",
+      "temp_range_c": [
+        15,
+        21
+      ],
+      "rainfall": "moderate"
+    },
+    "11": {
+      "conditions": "cool, occasional rain",
+      "temp_range_c": [
+        10,
+        17
+      ],
+      "rainfall": "moderate"
+    },
+    "12": {
+      "conditions": "cool and mostly dry",
+      "temp_range_c": [
+        7,
+        14
+      ],
+      "rainfall": "low"
+    }
+  }
+}
