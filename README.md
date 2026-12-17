@@ -16,7 +16,7 @@ Requires Python 3.10+ and a free [Groq API key](https://console.groq.com/keys) (
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-cp .env.example .env             # Windows: copy .env.example .env
+cp .env             # Windows: copy .env.example .env
 ```
 
 Open `.env` and paste your key:
